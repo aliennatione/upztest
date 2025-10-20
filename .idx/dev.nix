@@ -13,8 +13,8 @@
   idx = {
     # VS Code extensions.
     extensions = [
-      "dbaeumer.vscode-eslint", # ESLint for code quality
-      "esbenp.prettier-vscode", # Prettier for code formatting
+      "dbaeumer.vscode-eslint" # ESLint for code quality
+      "esbenp.prettier-vscode" # Prettier for code formatting
       "google.gemini-cli-vscode-ide-companion"
     ];
 
