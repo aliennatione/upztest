@@ -7,5 +7,5 @@ export default defineConfig({
   // When deploying to GitHub Pages, you need to set this to the name of your repository.
   // For example, if your repository is at https://github.com/your-username/my-cool-app,
   // you would set base to '/my-cool-app/'.
-  base: '/', 
+  base: '/upztest/', 
 })
