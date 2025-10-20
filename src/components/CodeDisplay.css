@@ -1,0 +1,74 @@
+/* Stili per il contenitore principale */
+.code-display-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #f0f0f0; /* Sfondo leggermente più scuro per contrasto */
+}
+
+/* Stili per gli stati (loading, error, empty) */
+.loading, .error, .empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.empty h2 {
+  margin-bottom: 1rem;
+}
+
+/* Contenitore delle schede */
+.tabs {
+  display: flex;
+  flex-wrap: wrap; /* Le schede vanno a capo se non c'è spazio */
+  background-color: #e0e0e0;
+  padding: 0.25rem;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Stile dei pulsanti delle schede */
+.tab-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #333;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.tab-button:hover {
+  background-color: #d0d0d0;
+}
+
+/* Stile della scheda attiva */
+.tab-button.active {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  font-weight: bold;
+}
+
+/* Area del contenuto del codice */
+.code-content {
+  flex-grow: 1;
+  overflow: auto; /* Aggiunge barre di scorrimento se il contenuto è troppo grande */
+  background-color: #ffffff;
+  padding: 1rem;
+}
+
+.code-content pre {
+  margin: 0;
+  white-space: pre-wrap; /* Manda a capo il testo lungo */
+  word-wrap: break-word;
+}
+
+.code-content code {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.95rem;
+  color: #333;
+}
